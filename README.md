@@ -12,7 +12,7 @@
 <h2>📊 Some stats</h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-7%2C276%20hrs%2047%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-7%2C278%20hrs%2045%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-127%20hrs%2058%20mins-blue?style=flat)
 
@@ -22,29 +22,29 @@
 🕑︎ Time Zone: Europe/Brussels
 
 💬 Programming Languages: 
-TypeScript               5 hrs 1 min         ██████████████████░░░░░░░   73.71 % 
-Go                       47 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.64 % 
-XML                      25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.17 % 
-Markdown                 18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.46 % 
-Text                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.58 % 
+TypeScript               5 hrs 1 min         ████████████████████░░░░░   78.47 % 
+XML                      25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.57 % 
+Go                       23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
+Markdown                 18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.68 % 
+Text                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.75 % 
 
 🐱‍💻 Projects: 
-auth                     3 hrs 7 mins        ███████████░░░░░░░░░░░░░░   45.91 % 
-infisical                2 hrs 16 mins       ████████░░░░░░░░░░░░░░░░░   33.29 % 
-blueprint                29 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
-join                     28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.97 % 
-Unknown Project          14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.52 % 
+auth                     3 hrs 7 mins        ████████████░░░░░░░░░░░░░   48.87 % 
+infisical                2 hrs 16 mins       █████████░░░░░░░░░░░░░░░░   35.44 % 
+join                     28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.42 % 
+Unknown Project          14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.74 % 
+arbiter                  12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
 
 💻 Operating System: 
-Linux                    6 hrs 49 mins       █████████████████████████   100.00 % 
+Linux                    6 hrs 24 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 33 mins (8.19%)
+⏱ AI Coding Time: 33 mins (8.72%)
 
-✍️ 0 lines written by AI, 378 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 361 lines written by hand (0.0% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
@@ -60,5 +60,5 @@ Linux                    6 hrs 49 mins       ███████████�
 ```
 
 
- Last Updated on 27/11/2026 01:51:42 UTC
+ Last Updated on 28/11/2026 01:33:20 UTC
 <!--END_SECTION:waka-->
