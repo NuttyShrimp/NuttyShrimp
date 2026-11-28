@@ -22,43 +22,43 @@
 🕑︎ Time Zone: Europe/Brussels
 
 💬 Programming Languages: 
-TypeScript               5 hrs 1 min         ████████████████████░░░░░   78.47 % 
-XML                      25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.57 % 
-Go                       23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.99 % 
-Markdown                 18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.68 % 
-Text                     10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.75 % 
+TypeScript               5 hrs 6 mins        █████████████████░░░░░░░░   67.98 % 
+Go                       1 hr 17 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.30 % 
+XML                      51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.52 % 
+Markdown                 9 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   02.00 % 
+MDX                      2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.62 % 
 
 🐱‍💻 Projects: 
-auth                     3 hrs 7 mins        ████████████░░░░░░░░░░░░░   48.87 % 
-infisical                2 hrs 16 mins       █████████░░░░░░░░░░░░░░░░   35.44 % 
-join                     28 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.42 % 
-Unknown Project          14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.74 % 
-arbiter                  12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
+auth                     3 hrs 16 mins       ███████████░░░░░░░░░░░░░░   43.56 % 
+infisical                2 hrs 1 min         ███████░░░░░░░░░░░░░░░░░░   26.98 % 
+join                     1 hr 53 mins        ██████░░░░░░░░░░░░░░░░░░░   25.23 % 
+arbiter                  10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.22 % 
+blueprint                4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.08 % 
 
 💻 Operating System: 
-Linux                    6 hrs 24 mins       █████████████████████████   100.00 % 
+Linux                    7 hrs 30 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 33 mins (8.72%)
+⏱ AI Coding Time: 24 mins (5.42%)
 
-✍️ 0 lines written by AI, 361 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 348 lines written by hand (0.0% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 6 AI Prompts
+🧠 1 AI Sessions, 2 AI Prompts
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 93 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
+📝 Concise Prompter — average 112 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 28/11/2026 01:33:20 UTC
+ Last Updated on 28/11/2026 23:52:14 UTC
 <!--END_SECTION:waka-->
