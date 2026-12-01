@@ -22,29 +22,29 @@
 🕑︎ Time Zone: Europe/Brussels
 
 💬 Programming Languages: 
-TypeScript               5 hrs 6 mins        █████████████████░░░░░░░░   67.29 % 
-Go                       1 hr 10 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
-XML                      26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.87 % 
-Nix                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.09 % 
-Markdown                 22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.93 % 
+TypeScript               3 hrs 17 mins       ███████████████░░░░░░░░░░   58.90 % 
+Go                       1 hr 3 mins         █████░░░░░░░░░░░░░░░░░░░░   19.07 % 
+XML                      26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.98 % 
+Nix                      23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.93 % 
+Markdown                 22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.63 % 
 
 🐱‍💻 Projects: 
-auth                     3 hrs 16 mins       ███████████░░░░░░░░░░░░░░   43.12 % 
-infisical                2 hrs 1 min         ███████░░░░░░░░░░░░░░░░░░   26.71 % 
-join                     1 hr 25 mins        █████░░░░░░░░░░░░░░░░░░░░   18.71 % 
-nixos-config             36 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.05 % 
-arbiter                  10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.20 % 
+auth                     3 hrs 17 mins       ███████████████░░░░░░░░░░   59.04 % 
+join                     1 hr 25 mins        ██████░░░░░░░░░░░░░░░░░░░   25.45 % 
+nixos-config             36 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.95 % 
+arbiter                  10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.99 % 
+blueprint                4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
 
 💻 Operating System: 
-Linux                    7 hrs 35 mins       █████████████████████████   100.00 % 
+Linux                    5 hrs 34 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 40 mins (8.82%)
+⏱ AI Coding Time: 40 mins (12.0%)
 
-✍️ 15 lines written by AI, 360 lines written by hand (4.0% AI-written)
+✍️ 15 lines written by AI, 203 lines written by hand (6.88% AI-written)
 
 🔤 125,527 Input Tokens, 2,035 Output Tokens
 
@@ -55,12 +55,12 @@ Linux                    7 hrs 35 mins       ███████████�
 OMP                      15 lines            █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 4.0% of written lines came from AI
+🧑‍💻 Mostly Hands-On — 6.88% of written lines came from AI
 📝 Concise Prompter — average 220 characters per prompt
 🎯 One-Shot Prompter — average 0 prompts per session
-🔍 Hands-On Reviewer — 97.85% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 97.06% of changed lines were hand-edited
 ```
 
 
- Last Updated on 30/11/2026 00:36:47 UTC
+ Last Updated on 01/12/2026 08:38:49 UTC
 <!--END_SECTION:waka-->
