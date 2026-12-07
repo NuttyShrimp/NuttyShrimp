@@ -12,7 +12,7 @@
 <h2>📊 Some stats</h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-7%2C280%20hrs%2042%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-7%2C281%20hrs%2027%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-128%20hrs%2014%20mins-blue?style=flat)
 
@@ -22,44 +22,26 @@
 🕑︎ Time Zone: Europe/Brussels
 
 💬 Programming Languages: 
-Markdown                 57 mins             ███████████░░░░░░░░░░░░░░   43.80 % 
-Nix                      41 mins             ████████░░░░░░░░░░░░░░░░░   31.01 % 
-Go                       15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.71 % 
-TypeScript               13 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.48 % 
-Makefile                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.50 % 
+Markdown                 1 hr 9 mins         █████████████░░░░░░░░░░░░   50.03 % 
+Nix                      30 mins             ██████░░░░░░░░░░░░░░░░░░░   22.12 % 
+Go                       15 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.10 % 
+TypeScript               13 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
+YAML                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.24 % 
 
 🐱‍💻 Projects: 
-homelab-infra            47 mins             █████████░░░░░░░░░░░░░░░░   35.81 % 
-auth                     47 mins             █████████░░░░░░░░░░░░░░░░   35.52 % 
-nixos-config             37 mins             ███████░░░░░░░░░░░░░░░░░░   28.38 % 
-ansible-config           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
+homelab-infra            1 hr 32 mins        █████████████████░░░░░░░░   66.35 % 
+auth                     47 mins             ████████░░░░░░░░░░░░░░░░░   33.65 % 
 
 💻 Operating System: 
-Linux                    2 hrs 12 mins       █████████████████████████   100.00 % 
+Linux                    2 hrs 19 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 15 mins (11.88%)
-
-✍️ 15 lines written by AI, 42 lines written by hand (26.32% AI-written)
-
-🔤 125,527 Input Tokens, 2,035 Output Tokens
-
-💵 $0.77 Estimated AI Cost This Week
-
-🧠 14 AI Sessions, 3 AI Prompts
-
-OMP                      15 lines            █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 26.32% of written lines came from AI
-📝 Concise Prompter — average 167 characters per prompt
-🎯 One-Shot Prompter — average 0 prompts per session
-🔍 Hands-On Reviewer — 89.36% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 06/12/2026 00:25:17 UTC
+ Last Updated on 07/12/2026 00:29:36 UTC
 <!--END_SECTION:waka-->
