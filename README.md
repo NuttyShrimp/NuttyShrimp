@@ -12,7 +12,7 @@
 <h2>📊 Some stats</h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-7%2C283%20hrs%2057%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-7%2C284%20hrs%2032%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-128%20hrs%2031%20mins-blue?style=flat)
 
@@ -22,26 +22,26 @@
 🕑︎ Time Zone: Europe/Brussels
 
 💬 Programming Languages: 
-Markdown                 1 hr 15 mins        ███████░░░░░░░░░░░░░░░░░░   29.59 % 
-Terraform                1 hr 9 mins         ███████░░░░░░░░░░░░░░░░░░   27.18 % 
-Nix                      33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.12 % 
-HCL                      23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.27 % 
-INI                      14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.52 % 
+Markdown                 1 hr 23 mins        ████████░░░░░░░░░░░░░░░░░   30.08 % 
+Terraform                1 hr 15 mins        ███████░░░░░░░░░░░░░░░░░░   27.32 % 
+Nix                      33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
+HCL                      23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 % 
+Bash                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
 
 🐱‍💻 Projects: 
-homelab-infra            4 hrs 2 mins        ████████████████████████░   94.56 % 
-auth                     13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.44 % 
+homelab-infra            4 hrs 37 mins       █████████████████████████   99.98 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 💻 Operating System: 
-Linux                    4 hrs 16 mins       █████████████████████████   100.00 % 
+Linux                    4 hrs 38 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 mins (6.75%)
+⏱ AI Coding Time: 17 mins (6.22%)
 
-✍️ 0 lines written by AI, 147 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 142 lines written by hand (0.0% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
@@ -57,5 +57,5 @@ Linux                    4 hrs 16 mins       ███████████�
 ```
 
 
- Last Updated on 09/12/2026 03:51:14 UTC
+ Last Updated on 10/12/2026 07:48:53 UTC
 <!--END_SECTION:waka-->
