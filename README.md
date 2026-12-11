@@ -22,24 +22,24 @@
 🕑︎ Time Zone: Europe/Brussels
 
 💬 Programming Languages: 
-Markdown                 1 hr 23 mins        ████████░░░░░░░░░░░░░░░░░   30.08 % 
-Terraform                1 hr 15 mins        ███████░░░░░░░░░░░░░░░░░░   27.32 % 
-Nix                      33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.09 % 
-HCL                      23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.54 % 
-Bash                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
+Terraform                1 hr 15 mins        ████████░░░░░░░░░░░░░░░░░   30.06 % 
+Markdown                 58 mins             ██████░░░░░░░░░░░░░░░░░░░   23.06 % 
+Nix                      33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
+HCL                      23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
+Bash                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 % 
 
 🐱‍💻 Projects: 
-homelab-infra            4 hrs 37 mins       █████████████████████████   99.98 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+homelab-infra            4 hrs 12 mins       █████████████████████████   99.97 % 
+Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 💻 Operating System: 
-Linux                    4 hrs 38 mins       █████████████████████████   100.00 % 
+Linux                    4 hrs 12 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 mins (6.22%)
+⏱ AI Coding Time: 17 mins (6.84%)
 
 ✍️ 0 lines written by AI, 142 lines written by hand (0.0% AI-written)
 
@@ -47,15 +47,15 @@ Linux                    4 hrs 38 mins       ███████████�
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 12 AI Prompts
+🧠 4 AI Sessions, 11 AI Prompts
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 27 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
+📝 Concise Prompter — average 26 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 10/12/2026 07:48:53 UTC
+ Last Updated on 11/12/2026 09:20:35 UTC
 <!--END_SECTION:waka-->
