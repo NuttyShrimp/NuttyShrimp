@@ -12,7 +12,7 @@
 <h2>📊 Some stats</h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-7%2C284%20hrs%2032%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-7%2C284%20hrs%2035%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-128%20hrs%2031%20mins-blue?style=flat)
 
@@ -22,24 +22,24 @@
 🕑︎ Time Zone: Europe/Brussels
 
 💬 Programming Languages: 
-Terraform                1 hr 15 mins        ████████░░░░░░░░░░░░░░░░░   30.06 % 
-Markdown                 58 mins             ██████░░░░░░░░░░░░░░░░░░░   23.06 % 
-Nix                      33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.31 % 
-HCL                      23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.40 % 
-Bash                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.50 % 
+Terraform                1 hr 15 mins        ████████░░░░░░░░░░░░░░░░░   32.49 % 
+Markdown                 56 mins             ██████░░░░░░░░░░░░░░░░░░░   24.32 % 
+HCL                      23 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.18 % 
+Bash                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.20 % 
+Nix                      16 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.15 % 
 
 🐱‍💻 Projects: 
-homelab-infra            4 hrs 12 mins       █████████████████████████   99.97 % 
-Unknown Project          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+homelab-infra            3 hrs 50 mins       █████████████████████████   98.76 % 
+Unknown Project          2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
 
 💻 Operating System: 
-Linux                    4 hrs 12 mins       █████████████████████████   100.00 % 
+Linux                    3 hrs 53 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 mins (6.84%)
+⏱ AI Coding Time: 17 mins (7.41%)
 
 ✍️ 0 lines written by AI, 142 lines written by hand (0.0% AI-written)
 
@@ -57,5 +57,5 @@ Linux                    4 hrs 12 mins       ███████████�
 ```
 
 
- Last Updated on 11/12/2026 09:20:35 UTC
+ Last Updated on 12/12/2026 09:51:00 UTC
 <!--END_SECTION:waka-->
