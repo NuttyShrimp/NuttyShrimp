@@ -22,32 +22,32 @@
 🕑︎ Time Zone: Europe/Brussels
 
 💬 Programming Languages: 
-Terraform                1 hr 13 mins        ███████░░░░░░░░░░░░░░░░░░   29.78 % 
-Nix                      50 mins             █████░░░░░░░░░░░░░░░░░░░░   20.52 % 
-HCL                      33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.40 % 
-Markdown                 31 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.72 % 
-Bash                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.69 % 
+Terraform                1 hr 10 mins        ████████░░░░░░░░░░░░░░░░░   32.18 % 
+Nix                      50 mins             ██████░░░░░░░░░░░░░░░░░░░   22.99 % 
+HCL                      22 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.05 % 
+Bash                     21 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.74 % 
+Markdown                 18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.48 % 
 
 🐱‍💻 Projects: 
-homelab-infra            4 hrs 3 mins        █████████████████████████   98.56 % 
-Unknown Project          3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.44 % 
+homelab-infra            3 hrs 36 mins       █████████████████████████   98.38 % 
+Unknown Project          3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.62 % 
 
 💻 Operating System: 
-Linux                    4 hrs 6 mins        █████████████████████████   100.00 % 
+Linux                    3 hrs 40 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 mins (7.0%)
+⏱ AI Coding Time: 15 mins (6.97%)
 
-✍️ 0 lines written by AI, 156 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 409 lines written by hand (0.0% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 11 AI Prompts
+🧠 3 AI Sessions, 8 AI Prompts
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
@@ -57,5 +57,5 @@ Linux                    4 hrs 6 mins        ███████████�
 ```
 
 
- Last Updated on 13/12/2026 07:40:07 UTC
+ Last Updated on 14/12/2026 08:07:19 UTC
 <!--END_SECTION:waka-->
