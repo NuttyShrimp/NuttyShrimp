@@ -22,35 +22,35 @@
 🕑︎ Time Zone: Europe/Brussels
 
 💬 Programming Languages: 
-Nix                      6 hrs 13 mins       ██████████░░░░░░░░░░░░░░░   42.00 % 
-YAML                     5 hrs 43 mins       ██████████░░░░░░░░░░░░░░░   38.60 % 
-Markdown                 1 hr 23 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.33 % 
-Other                    1 hr 8 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.68 % 
-exports                  5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
+Nix                      8 hrs 34 mins       ████████████░░░░░░░░░░░░░   48.41 % 
+YAML                     5 hrs 9 mins        ███████░░░░░░░░░░░░░░░░░░   29.05 % 
+Markdown                 1 hr 45 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.96 % 
+Other                    1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.76 % 
+Terraform                28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
 
 🐱‍💻 Projects: 
-homelab-infra            7 hrs 48 mins       █████████████░░░░░░░░░░░░   52.58 % 
-ansible-config-sw        5 hrs 8 mins        █████████░░░░░░░░░░░░░░░░   34.64 % 
-AGENTS.md                40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.52 % 
-wiki                     31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.50 % 
-Unknown Project          27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
+homelab-infra            11 hrs 53 mins      █████████████████░░░░░░░░   67.06 % 
+ansible-config-sw        4 hrs 6 mins        ██████░░░░░░░░░░░░░░░░░░░   23.16 % 
+AGENTS.md                40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 % 
+Unknown Project          33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.15 % 
+wiki                     15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
 
 💻 Operating System: 
-Linux                    14 hrs 50 mins      █████████████████████████   100.00 % 
+Linux                    17 hrs 43 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 34 mins (24.13%)
+⏱ AI Coding Time: 3 hrs 35 mins (20.27%)
 
-✍️ 39 lines written by AI, 718 lines written by hand (5.15% AI-written)
+✍️ 39 lines written by AI, 749 lines written by hand (4.95% AI-written)
 
-🔤 3,342,065 Input Tokens, 68,841 Output Tokens
+🔤 3,765,164 Input Tokens, 68,841 Output Tokens
 
-💵 $13.08 Estimated AI Cost This Week
+💵 $14.35 Estimated AI Cost This Week
 
-🧠 65 AI Sessions, 35 AI Prompts
+🧠 66 AI Sessions, 41 AI Prompts
 
 OMP                      39 lines            █████████████████████████   100.00 % 
 Mistral                  0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
@@ -59,12 +59,12 @@ Gemini                   0 lines             ░░░░░░░░░░░�
 GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 5.15% of written lines came from AI
-📝 Concise Prompter — average 92 characters per prompt
+🧑‍💻 Mostly Hands-On — 4.95% of written lines came from AI
+📝 Concise Prompter — average 82 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
-🔍 Hands-On Reviewer — 97.99% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 98.05% of changed lines were hand-edited
 ```
 
 
- Last Updated on 23/12/2026 23:23:05 UTC
+ Last Updated on 24/12/2026 23:09:34 UTC
 <!--END_SECTION:waka-->
