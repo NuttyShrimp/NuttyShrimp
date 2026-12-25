@@ -12,9 +12,9 @@
 <h2>📊 Some stats</h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-7%2C303%20hrs%2024%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-7%2C305%20hrs%2052%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-132%20hrs%2021%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-133%20hrs%2055%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
@@ -22,49 +22,49 @@
 🕑︎ Time Zone: Europe/Brussels
 
 💬 Programming Languages: 
-Nix                      8 hrs 34 mins       ████████████░░░░░░░░░░░░░   48.41 % 
-YAML                     5 hrs 9 mins        ███████░░░░░░░░░░░░░░░░░░   29.05 % 
-Markdown                 1 hr 45 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.96 % 
-Other                    1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.76 % 
-Terraform                28 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.72 % 
+Nix                      9 hrs 16 mins       ████████████░░░░░░░░░░░░░   48.94 % 
+YAML                     4 hrs 25 mins       ██████░░░░░░░░░░░░░░░░░░░   23.35 % 
+Markdown                 2 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.58 % 
+Other                    1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.61 % 
+Terraform                30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
 
 🐱‍💻 Projects: 
-homelab-infra            11 hrs 53 mins      █████████████████░░░░░░░░   67.06 % 
-ansible-config-sw        4 hrs 6 mins        ██████░░░░░░░░░░░░░░░░░░░   23.16 % 
-AGENTS.md                40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.78 % 
-Unknown Project          33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.15 % 
-wiki                     15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.45 % 
+homelab-infra            14 hrs 18 mins      ███████████████████░░░░░░   75.53 % 
+ansible-config-sw        3 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
+AGENTS.md                40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
+Unknown Project          38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.43 % 
+janle                    13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
 
 💻 Operating System: 
-Linux                    17 hrs 43 mins      █████████████████████████   100.00 % 
+Linux                    18 hrs 57 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 35 mins (20.27%)
+⏱ AI Coding Time: 5 hrs 9 mins (27.2%)
 
-✍️ 39 lines written by AI, 749 lines written by hand (4.95% AI-written)
+✍️ 256 lines written by AI, 829 lines written by hand (23.59% AI-written)
 
-🔤 3,765,164 Input Tokens, 68,841 Output Tokens
+🔤 5,417,473 Input Tokens, 86,392 Output Tokens
 
-💵 $14.35 Estimated AI Cost This Week
+💵 $19.21 Estimated AI Cost This Week
 
-🧠 66 AI Sessions, 41 AI Prompts
+🧠 68 AI Sessions, 48 AI Prompts
 
-OMP                      39 lines            █████████████████████████   100.00 % 
+Qwen                     221 lines           █████████████████████░░░░   85.00 % 
+OMP                      39 lines            ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
 Mistral                  0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Iq                       0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-GLM                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 4.95% of written lines came from AI
-📝 Concise Prompter — average 82 characters per prompt
+🧑‍💻 Mostly Hands-On — 23.59% of written lines came from AI
+📝 Concise Prompter — average 88 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
-🔍 Hands-On Reviewer — 98.05% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 88.73% of changed lines were hand-edited
 ```
 
 
- Last Updated on 24/12/2026 23:09:34 UTC
+ Last Updated on 25/12/2026 23:07:48 UTC
 <!--END_SECTION:waka-->
