@@ -12,7 +12,7 @@
 <h2>📊 Some stats</h2>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-7%2C305%20hrs%2052%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-7%2C306%20hrs%2010%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-133%20hrs%2055%20mins-blue?style=flat)
 
@@ -22,17 +22,17 @@
 🕑︎ Time Zone: Europe/Brussels
 
 💬 Programming Languages: 
-Nix                      9 hrs 16 mins       ████████████░░░░░░░░░░░░░   48.94 % 
-YAML                     4 hrs 25 mins       ██████░░░░░░░░░░░░░░░░░░░   23.35 % 
-Markdown                 2 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.58 % 
-Other                    1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.61 % 
-Terraform                30 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+Nix                      9 hrs 16 mins       ████████████░░░░░░░░░░░░░   48.91 % 
+YAML                     4 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   22.24 % 
+Markdown                 2 hrs 43 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.38 % 
+Other                    1 hr 15 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.60 % 
+Terraform                32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.87 % 
 
 🐱‍💻 Projects: 
-homelab-infra            14 hrs 18 mins      ███████████████████░░░░░░   75.53 % 
-ansible-config-sw        3 hrs 4 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
-AGENTS.md                40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.54 % 
-Unknown Project          38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.43 % 
+homelab-infra            14 hrs 31 mins      ███████████████████░░░░░░   76.64 % 
+ansible-config-sw        2 hrs 46 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
+AGENTS.md                40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.53 % 
+Unknown Project          38 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.42 % 
 janle                    13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.16 % 
 
 💻 Operating System: 
@@ -42,15 +42,15 @@ Linux                    18 hrs 57 mins      ███████████�
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 9 mins (27.2%)
+⏱ AI Coding Time: 5 hrs 5 mins (26.83%)
 
-✍️ 256 lines written by AI, 829 lines written by hand (23.59% AI-written)
+✍️ 256 lines written by AI, 832 lines written by hand (23.53% AI-written)
 
-🔤 5,417,473 Input Tokens, 86,392 Output Tokens
+🔤 5,325,733 Input Tokens, 86,392 Output Tokens
 
-💵 $19.21 Estimated AI Cost This Week
+💵 $18.94 Estimated AI Cost This Week
 
-🧠 68 AI Sessions, 48 AI Prompts
+🧠 67 AI Sessions, 46 AI Prompts
 
 Qwen                     221 lines           █████████████████████░░░░   85.00 % 
 OMP                      39 lines            ████░░░░░░░░░░░░░░░░░░░░░   15.00 % 
@@ -59,12 +59,12 @@ Iq                       0 lines             ░░░░░░░░░░░�
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 23.59% of written lines came from AI
-📝 Concise Prompter — average 88 characters per prompt
+🧑‍💻 Mostly Hands-On — 23.53% of written lines came from AI
+📝 Concise Prompter — average 90 characters per prompt
 🎯 One-Shot Prompter — average 1 prompts per session
-🔍 Hands-On Reviewer — 88.73% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 88.74% of changed lines were hand-edited
 ```
 
 
- Last Updated on 25/12/2026 23:07:48 UTC
+ Last Updated on 26/12/2026 22:15:21 UTC
 <!--END_SECTION:waka-->
