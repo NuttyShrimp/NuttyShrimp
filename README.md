@@ -22,48 +22,46 @@
 🕑︎ Time Zone: Europe/Brussels
 
 💬 Programming Languages: 
-Nix                      4 hrs 57 mins       ██████░░░░░░░░░░░░░░░░░░░   22.74 % 
-Markdown                 3 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.04 % 
-YAML                     3 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   13.76 % 
-Bash                     2 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.15 % 
-INI                      2 hrs 8 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.83 % 
+Nix                      4 hrs 16 mins       █████░░░░░░░░░░░░░░░░░░░░   21.07 % 
+YAML                     2 hrs 54 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.37 % 
+Bash                     2 hrs 34 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.69 % 
+INI                      2 hrs 12 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.91 % 
+Markdown                 2 hrs 1 min         ███░░░░░░░░░░░░░░░░░░░░░░   10.02 % 
 
 🐱‍💻 Projects: 
-homelab-infra            20 hrs 55 mins      ████████████████████████░   95.89 % 
-Unknown Project          23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
-ansible-config           17 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.31 % 
-ansible-config-sw        13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.01 % 
+homelab-infra            18 hrs 47 mins      ███████████████████████░░   92.75 % 
+Unknown Project          39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.24 % 
+ansible-config           19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.58 % 
+website                  16 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.35 % 
+ansible-config-sw        13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.09 % 
 
 💻 Operating System: 
-Linux                    21 hrs 49 mins      █████████████████████████   100.00 % 
+Linux                    20 hrs 16 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 6 hrs 50 mins (31.35%)
+⏱ AI Coding Time: 5 hrs 24 mins (26.71%)
 
-✍️ 413 lines written by AI, 790 lines written by hand (34.33% AI-written)
+✍️ 196 lines written by AI, 735 lines written by hand (21.05% AI-written)
 
-🔤 7,166,734 Input Tokens, 140,219 Output Tokens
+🔤 6,029,772 Input Tokens, 122,668 Output Tokens
 
-💵 $24.21 Estimated AI Cost This Week
+💵 $17.68 Estimated AI Cost This Week
 
-🧠 12 AI Sessions, 44 AI Prompts
+🧠 11 AI Sessions, 40 AI Prompts
 
-Qwen                     448 lines           █████████████████████████   100.00 % 
+Qwen                     227 lines           █████████████████████████   100.00 % 
 Mistral                  0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Iq                       0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
-Antigravity-Cli          0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 34.33% of written lines came from AI
-📝 Concise Prompter — average 250 characters per prompt
+🧑‍💻 Mostly Hands-On — 21.05% of written lines came from AI
+📝 Concise Prompter — average 256 characters per prompt
 🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 79.87% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 88.51% of changed lines were hand-edited
 ```
 
 
- Last Updated on 31/12/2026 23:49:07 UTC
+ Last Updated on 01/01/2027 23:57:52 UTC
 <!--END_SECTION:waka-->
